@@ -1,0 +1,44 @@
+Material on this website that was made by others. All of it may be used commercially, except the pictures supplied by Prime Edge, the client logos and the signs of the test agencies: they belong to their owners.
+
+PHOTOGRAPHS
+City buses, school buses and electric buses (home page and the pages of the industries): pictures supplied by Prime Edge. The rights stay with their owners.
+From Wikimedia Commons:
+  Large cargo port, by chuttersnap, CC0, https://commons.wikimedia.org/wiki/File:Large_cargo_port_(Unsplash).jpg
+  Outdoor cctv, by Rishabh Varshney, CC0, https://commons.wikimedia.org/wiki/File:Outdoor_cctv_(Unsplash).jpg
+  Colombo Express in Altenwerder at night, by Martin Damboldt, CC0, https://commons.wikimedia.org/wiki/File:Colombo_Express_in_Altenwerder_at_night-799096.jpeg
+  Persons Under CCTV Cameras, by Matthew Henry, CC0, https://commons.wikimedia.org/wiki/File:Persons_Under_CCTV_Cameras_374103.jpg
+
+THE 3D BUS, THE FILM AND THE VOICE
+Products      All 37 models (tools/cad, tools/cad/step, models/units) and the small pieces in the opening of the home page
+              (images/bit-*.webp, tools/bits) were made for this website by script.
+              No model of others was used. Most screens and labels are our own drawings.
+The bus       Made for this website by script (tools/bus).
+People        "Microsoft Rocketbox" avatars, MIT licence, commercial use allowed; heads, bodies, colours and clothes
+              combined anew into 22 fictional people. None of them shows a real person. Licence text and list: models/LICENCES.txt
+Voice         Spoken by a computer voice made on our own computer: Kokoro-82M by hexgrad, Apache License 2.0, commercial use
+              allowed, https://huggingface.co/hexgrad/Kokoro-82M . No real person speaks. The words are our own.
+Street, road  Pictures of Poly Haven (https://polyhaven.com), licence CC0 (public domain, no credit needed), changed by us:
+              "Wide Street 01" (behind the windows of the bus and on the screens of the camera mirrors and the 360 degree camera),
+              "Urban Street 01" (screens of the blind spot detection), "Asphalt Track" (models/road.webp), and on the same screens
+              "Jacaranda Tree", "Clean Asphalt", "Aerial Asphalt 01", "Concrete Pavers 02", "Leafy Grass".
+Clips         The short films in clips/ (each product at its place on the bus, and the small moving pictures on the products
+              page) are our own recordings of this 3D bus and of our own product pages.
+
+TEST AGENCIES
+The names and signs of ARAI, ICAT and GARC (home page and contact page) belong to these agencies.
+
+CLIENT LOGOS
+The names and logos under "In good company" on the home page are trademarks of their owners and are shown there only to name
+the companies Prime Edge works with. Two files come from Wikimedia Commons under CC BY-SA 4.0:
+Citilinc, by Thenexttalk, https://commons.wikimedia.org/wiki/File:Citilinc_Logo.png
+AICTSL, by ParvJain1008, https://commons.wikimedia.org/wiki/File:Atal_Indore_City_Transport_Services_Limited.svg
+
+MAP
+The land on the map "And overseas." (home page) is drawn from Natural Earth, https://www.naturalearthdata.com, public domain.
+
+SOFTWARE AND TYPEFACES
+3D library    three.js, MIT Licence, https://threejs.org (licence text is inside js/three.min.js)
+Typefaces     Plus Jakarta Sans (the page text, as in the PE Teams app), Figtree and Saira (on the 3D bus only), Anton (the
+              giant words in the opening of the home page), SIL Open Font Licence (texts in the fonts folder)
+
+The pictures of the bus and of the units were made for Prime Edge with the product viewer on this site.

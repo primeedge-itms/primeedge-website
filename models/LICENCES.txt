@@ -1,0 +1,35 @@
+bus.glb, bus-lite.glb  (the 3D bus, its cabin and the bus stop; made by tools/bus/make.mjs, drawn by js/bus.js)
+  Shapes, colours, stickers, measured light and all programs: made for this website by script, no parts of others.
+  Street behind the windows (tools/bus/street-a.webp, street-b.webp): cut from the panorama "Wide Street 01" by Poly Haven,
+    https://polyhaven.com/a/wide_street_01 , licence CC0 (public domain, commercial use allowed, no credit needed). Softly blurred by tools/bus/street.py.
+  Prime Edge logo: images/logo.svg of this website.
+
+people.glb, people-lite.glb, people.json  (the driver, the passengers and the people around the bus; made by tools/people/make.mjs, drawn by js/people.js)
+  Bodies, picture textures and movements: "Microsoft Rocketbox" avatars, https://github.com/microsoft/Microsoft-Rocketbox , MIT licence, commercial use allowed (text below).
+    Avatars used: Business_Female_01 _04, Business_Male_05 _06 _07, Delivery_Male_01, Female_Adult_01 _02 _03 _05 _06 _07 _08 _09 _15 _17, Male_Adult_02 _05 _07 _08 _11 _14 _15 _16 _20,
+    Medical_Female_01, Medical_Male_01 _03, Pilot_Male_03, Wood_Male_01; animations: sitting, standing, walking and phone clips of the folder Assets/Animations.
+  Changed for this website: heads and bodies combined anew into 22 fictional people; new colours for skin, hair and clothes; prints and badges removed; new woven patterns; one texture for each person;
+    fewer triangles; new poses on the bus seats, at the wheel, at strap, pole and card reader; soft shade measured for each point. None of them shows a real person.
+  The phone and the card in their hands: made for this website by script.
+
+  MIT License
+
+  Copyright (c) 2020 Microsoft
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
